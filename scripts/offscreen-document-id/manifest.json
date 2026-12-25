@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Offscreen document ID check",
+  "version": "1.0",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "offscreen"
+  ],
+  "action": {
+    "default_popup": "check.html"
+  }
+}
