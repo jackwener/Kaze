@@ -90,8 +90,8 @@ Find a flight from London to Lisbon on Friday under €120
 It opens what it needs in a tab group named for the task while you keep browsing. Press ⌘. to
 take over, and when it's done, one press closes the tabs it opened.
 
-**5. Use it from your other agents.** Kaze finds Claude Code, Codex, Cursor, Claude Desktop,
-Gemini CLI and DeepSeek Harness on your Mac and connects them once through its MCP server. In
+**5. Use it from your other agents.** Kaze finds Claude Code, Codex, Cursor, Claude Desktop
+and DeepSeek Harness on your Mac and connects them once through its MCP server. In
 Claude Code, for example:
 
 ```
