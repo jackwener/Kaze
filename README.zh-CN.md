@@ -83,7 +83,7 @@ Kaze 的 agent 用的就是你自己浏览器里的登录状态，所以平时�
 标签页。
 
 **5. 让你的其他 agent 也用上。** Kaze 会找到你 Mac 上的 Claude Code、Codex、Cursor、
-Claude Desktop、Gemini CLI 和 DeepSeek Harness，通过它的 MCP 服务一次接好。比如在 Claude Code 里：
+Claude Desktop 和 DeepSeek Harness，通过它的 MCP 服务一次接好。比如在 Claude Code 里：
 
 ```
 读一下我在 Kaze 里开着的航班，把最便宜的加进 plan.md
